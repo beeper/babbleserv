@@ -8,7 +8,7 @@ require (
 	github.com/go-chi/chi/v5 v5.4.0
 	github.com/jedib0t/go-pretty/v6 v6.7.5
 	github.com/matrix-org/gomatrix v0.0.0-20220926102614-ceba4d9f7530
-	github.com/matrix-org/gomatrixserverlib v0.0.0-20250116181547-c4f1e01eab0d
+	github.com/matrix-org/gomatrixserverlib v0.0.0-20240328203753-c2391f7113a5
 	github.com/minio/minio-go/v7 v7.0.74
 	github.com/redis/go-redis/v9 v9.5.5
 	github.com/rs/xid v1.6.0
